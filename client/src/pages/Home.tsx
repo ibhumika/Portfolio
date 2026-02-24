@@ -7,43 +7,37 @@ const navItems = ["Home", "About", "Projects", "Services", "Contact"];
 
 const projects = [
   {
-    title: "E-Commerce Website",
-    desc: "Modern online store with product filtering, cart, and payment system.",
-    image: "/project1.png",
-    tags: ["HTML", "CSS", "React"]
-  },
-  {
-    title: "Portfolio Website",
-    desc: "Personal portfolio to showcase my design and coding projects.",
-    image: "/project2.png",
-    tags: ["HTML", "CSS", "Bootstrap"]
-  },
-  {
-    title: "Weather App",
-    desc: "Responsive app showing real-time weather data using API integration.",
+    title: "Weather Checker Web Application",
+    desc: "Developed a fully interactive weather dashboard utilizing JavaScript, RESTful API Design and asynchronous data fetching, leading to a 100% reduction in page reloads.",
     image: "/project3.png",
-    tags: ["HTML", "CSS", "API"]
+    tags: ["HTML", "CSS", "JavaScript", "REST APIs"]
+  },
+  {
+    title: "Library Management System",
+    desc: "Engineered a library management system utilizing Java, AWT, and Swing for the UI and SQL for the database, streamlining book checkout processes.",
+    image: "/project1.png",
+    tags: ["Java", "AWT", "Swing", "MySQL"]
   }
 ];
 
 const services = [
   {
     icon: Code2,
-    title: "Web Development",
-    desc: "I create responsive, modern websites using the latest technologies and best practices. From concept to deployment, I ensure your website looks great and performs perfectly.",
-    tags: ["Responsive Design", "Performance Optimized", "SEO Friendly"]
+    title: "AI and Machine Learning",
+    desc: "IBM Internship focusing on Generative AI tools and Prompt Engineering, leading to a 20% improvement in content generation speed.",
+    tags: ["Generative AI", "Prompt Engineering", "watsonx"]
   },
   {
     icon: Smartphone,
-    title: "Mobile Development",
-    desc: "Building cross-platform mobile applications that work seamlessly on both iOS and Android devices using modern frameworks and tools.",
-    tags: ["Cross-Platform", "Native Performance", "User Friendly"]
+    title: "Web Development",
+    desc: "Experience in building responsive and interactive web applications using modern technologies like ReactJS and JavaScript.",
+    tags: ["ReactJS", "Responsive Design", "JavaScript"]
   },
   {
     icon: Palette,
-    title: "UI/UX Design",
-    desc: "Designing intuitive and beautiful user interfaces that provide exceptional user experiences. I focus on usability, accessibility, and visual appeal.",
-    tags: ["User-Centered", "Modern Design", "Accessibility"]
+    title: "Technology Consulting",
+    desc: "Deloitte simulation mapping out technology infrastructure and identifying key areas for improvement in project plans.",
+    tags: ["Infrastructure Mapping", "Technical Writing", "Project Planning"]
   }
 ];
 
@@ -131,13 +125,13 @@ export default function Home() {
         </ul>
       </nav>
 
-      {/* Floating Instagram handle */}
+      {/* Floating Name */}
       <div className="fixed right-8 top-1/2 -translate-y-1/2 z-40 hidden lg:flex flex-col items-center gap-4">
         <div className="p-3 glass-nav rounded-2xl mb-2">
           <TerminalSquare className="w-8 h-8 text-foreground" />
         </div>
         <p className="font-sans font-bold tracking-wider vertical-text text-xl" style={{ writingMode: 'vertical-rl', transform: 'rotate(180deg)'}}>
-          @AMINE_CODES
+          @BHUMIKA_CODES
         </p>
       </div>
 
@@ -154,34 +148,34 @@ export default function Home() {
             >
               <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-primary/20 bg-primary/5 text-primary text-sm font-medium">
                 <span className="w-2 h-2 rounded-full bg-primary animate-pulse" />
-                Available for freelance work
+                Available for opportunities
               </div>
               <h1 className="text-5xl sm:text-7xl font-serif font-bold text-foreground">
-                Hi, I'm Amine
+                Hi, I'm Bhumika
               </h1>
               <h2 className="text-3xl sm:text-4xl font-sans font-semibold text-primary">
-                Frontend Developer
+                Computer Applications Graduate
               </h2>
               <p className="text-muted-foreground text-lg max-w-lg leading-relaxed">
-                I create beautiful, functional, and user-centered digital experiences. With 2+ years of experience in web development, I bring ideas to life through clean code and thoughtful design.
+                Specializing in Web Development, AI, and Software Engineering. I build efficient, responsive, and data-driven applications that solve real-world problems.
               </p>
               
               <div className="flex items-center gap-4 text-sm text-foreground/80 pt-2">
-                <span className="flex items-center gap-1"><MapPin className="w-4 h-4" /> Based in Algeria</span>
-                <span className="flex items-center gap-1"><div className="w-2 h-2 rounded-full bg-green-500" /> Available Now</span>
+                <span className="flex items-center gap-1"><MapPin className="w-4 h-4" /> Gurugram, Haryana</span>
+                <span className="flex items-center gap-1"><div className="w-2 h-2 rounded-full bg-green-500" /> Open to Roles</span>
               </div>
 
               <div className="flex flex-wrap gap-4 pt-6">
                 <Button className="bg-primary hover:bg-primary/90 text-white rounded-full px-8 py-6 text-lg shadow-[0_0_20px_rgba(244,63,94,0.4)] transition-all hover:scale-105">
-                  Hire Me <ExternalLink className="w-4 h-4 ml-2" />
+                  Contact Me <ExternalLink className="w-4 h-4 ml-2" />
                 </Button>
                 <Button variant="outline" className="rounded-full px-8 py-6 text-lg border-primary/30 hover:bg-primary/10 transition-all">
-                  Download CV
+                  Download Resume
                 </Button>
               </div>
 
               <div className="flex items-center gap-6 pt-12">
-                <span className="text-sm font-medium text-muted-foreground">Follow me:</span>
+                <span className="text-sm font-medium text-muted-foreground">Find me on:</span>
                 <div className="flex gap-4">
                   <a href="#" className="text-foreground/70 hover:text-primary transition-colors"><Github className="w-5 h-5" /></a>
                   <a href="#" className="text-foreground/70 hover:text-primary transition-colors"><Linkedin className="w-5 h-5" /></a>
@@ -198,11 +192,11 @@ export default function Home() {
             >
               <div className="absolute inset-0 bg-primary/20 blur-[100px] rounded-full pointer-events-none" />
               <div className="relative z-10 glass-card p-4 rounded-[2rem] border border-primary/20 shadow-[0_0_40px_rgba(244,63,94,0.15)]">
-                <img src="/profile.jpg" alt="Amine" className="w-full rounded-[1.5rem] object-cover" />
+                <img src="/profile.jpg" alt="Bhumika" className="w-full rounded-[1.5rem] object-cover" />
               </div>
               <div className="absolute -bottom-6 -left-6 bg-background border border-primary/30 p-4 rounded-2xl shadow-xl z-20">
-                <p className="font-serif font-bold text-2xl text-primary">2+</p>
-                <p className="text-xs text-muted-foreground uppercase tracking-wider">Years Exp.</p>
+                <p className="font-serif font-bold text-2xl text-primary">MCA</p>
+                <p className="text-xs text-muted-foreground uppercase tracking-wider">Candidate 2025</p>
               </div>
             </motion.div>
           </div>
@@ -218,23 +212,23 @@ export default function Home() {
           >
             <div className="lg:col-span-7 space-y-6">
               <h2 className="text-sm font-sans font-bold tracking-[0.2em] text-primary uppercase">About Me</h2>
-              <h3 className="text-4xl font-serif font-bold">Passionate & Creative<br/>Developer</h3>
+              <h3 className="text-4xl font-serif font-bold">Bridging Software & Intelligence</h3>
               <div className="space-y-4 text-muted-foreground text-lg leading-relaxed">
                 <p>
-                  Hi! I'm Amine Hamzaoui, a passionate and creative UI/UX Designer and Frontend Developer based in Algeria.
+                  I'm Bhumika, a Master of Computer Applications student at Gurugram University with a strong foundation in Web Development and AI.
                 </p>
                 <p>
-                  I'm currently a second-year Computer Science student, where I've developed a deep interest in designing intuitive and visually appealing user interfaces that bring ideas to life on the web.
-                </p>
-                <p>
-                  I'm particularly focused on modern web design, responsive layouts, and interactive user experiences that blend beauty with functionality.
+                  During my internships at IBM and Deloitte, I've honed my skills in Generative AI, Prompt Engineering, and Technology Consulting. I'm passionate about building responsive interfaces and data-driven systems.
                 </p>
                 <div className="pt-4">
-                  <p className="font-semibold text-foreground mb-3">Right now, I'm improving my skills in:</p>
-                  <ul className="space-y-2">
-                    <li className="flex items-center gap-2"><div className="w-1.5 h-1.5 rounded-full bg-primary" /> Figma and Adobe XD for UI/UX design</li>
-                    <li className="flex items-center gap-2"><div className="w-1.5 h-1.5 rounded-full bg-primary" /> HTML, CSS, JavaScript, and Tailwind CSS for frontend development</li>
-                    <li className="flex items-center gap-2"><div className="w-1.5 h-1.5 rounded-full bg-primary" /> Creating personal projects and exploring new web technologies</li>
+                  <p className="font-semibold text-foreground mb-3">Core Technical Skills:</p>
+                  <ul className="grid grid-cols-2 gap-y-2">
+                    <li className="flex items-center gap-2"><div className="w-1.5 h-1.5 rounded-full bg-primary" /> Python & Java</li>
+                    <li className="flex items-center gap-2"><div className="w-1.5 h-1.5 rounded-full bg-primary" /> ReactJS & JavaScript</li>
+                    <li className="flex items-center gap-2"><div className="w-1.5 h-1.5 rounded-full bg-primary" /> HTML & CSS</li>
+                    <li className="flex items-center gap-2"><div className="w-1.5 h-1.5 rounded-full bg-primary" /> SQL & DBMS</li>
+                    <li className="flex items-center gap-2"><div className="w-1.5 h-1.5 rounded-full bg-primary" /> Data Structures</li>
+                    <li className="flex items-center gap-2"><div className="w-1.5 h-1.5 rounded-full bg-primary" /> Git & GitHub</li>
                   </ul>
                 </div>
               </div>
@@ -245,7 +239,7 @@ export default function Home() {
               <div className="relative glass-card p-4 rounded-[2rem] border border-primary/20 rotate-3 transition-transform hover:rotate-0 duration-500">
                 <div className="absolute -top-4 -left-4 w-12 h-6 bg-[#3f111a] -rotate-12 shadow-md z-10" />
                 <div className="absolute -bottom-4 -right-4 w-12 h-6 bg-[#3f111a] -rotate-12 shadow-md z-10" />
-                <img src="/profile.jpg" alt="Amine" className="w-full rounded-[1.5rem] object-cover" />
+                <img src="/profile.jpg" alt="Bhumika" className="w-full rounded-[1.5rem] object-cover" />
               </div>
             </div>
           </motion.div>
@@ -363,25 +357,25 @@ export default function Home() {
               </div>
 
               <div className="space-y-6">
-                <a href="mailto:aminehamzaoui1926@gmail.com" className="flex items-center gap-4 group cursor-pointer">
+                <a href="mailto:bhumikashaklan@gmail.com" className="flex items-center gap-4 group cursor-pointer">
                   <div className="w-12 h-12 rounded-full bg-primary/10 border border-primary/30 flex items-center justify-center group-hover:bg-primary transition-colors">
                     <Mail className="w-5 h-5 text-primary group-hover:text-white" />
                   </div>
-                  <span className="text-foreground/80 group-hover:text-primary transition-colors font-mono">aminehamzaoui1926@gmail.com</span>
+                  <span className="text-foreground/80 group-hover:text-primary transition-colors font-mono">bhumikashaklan@gmail.com</span>
                 </a>
                 
-                <a href="tel:+2130554159526" className="flex items-center gap-4 group cursor-pointer">
+                <a href="tel:+919773830765" className="flex items-center gap-4 group cursor-pointer">
                   <div className="w-12 h-12 rounded-full bg-primary/10 border border-primary/30 flex items-center justify-center group-hover:bg-primary transition-colors">
                     <Phone className="w-5 h-5 text-primary group-hover:text-white" />
                   </div>
-                  <span className="text-foreground/80 group-hover:text-primary transition-colors font-mono">+213 0554159526</span>
+                  <span className="text-foreground/80 group-hover:text-primary transition-colors font-mono">+91 9773830765</span>
                 </a>
 
                 <div className="flex items-center gap-4 group">
                   <div className="w-12 h-12 rounded-full bg-primary/10 border border-primary/30 flex items-center justify-center">
                     <MapPin className="w-5 h-5 text-primary" />
                   </div>
-                  <span className="text-foreground/80 font-mono">Algeria, Boumerdes</span>
+                  <span className="text-foreground/80 font-mono">Gurugram, Haryana</span>
                 </div>
               </div>
 
@@ -430,7 +424,7 @@ export default function Home() {
       
       {/* Footer */}
       <footer className="border-t border-white/5 py-8 text-center text-muted-foreground text-sm font-mono">
-        <p>© 2026 Amine Hamzaoui. All rights reserved.</p>
+        <p>© 2026 Bhumika. All rights reserved.</p>
       </footer>
     </div>
   );
