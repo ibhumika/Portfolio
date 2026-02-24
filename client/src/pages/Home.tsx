@@ -198,7 +198,7 @@ export default function Home() {
             >
               <div className="absolute inset-0 bg-primary/20 blur-[100px] rounded-full pointer-events-none" />
               <div className="relative z-10 glass-card p-4 rounded-[2rem] border border-primary/20 shadow-[0_0_40px_rgba(244,63,94,0.15)]">
-                <img src="/avatar1.png" alt="Amine" className="w-full rounded-[1.5rem] object-cover bg-white" />
+                <img src="/profile.jpg" alt="Amine" className="w-full rounded-[1.5rem] object-cover" />
               </div>
               <div className="absolute -bottom-6 -left-6 bg-background border border-primary/30 p-4 rounded-2xl shadow-xl z-20">
                 <p className="font-serif font-bold text-2xl text-primary">2+</p>
@@ -245,7 +245,7 @@ export default function Home() {
               <div className="relative glass-card p-4 rounded-[2rem] border border-primary/20 rotate-3 transition-transform hover:rotate-0 duration-500">
                 <div className="absolute -top-4 -left-4 w-12 h-6 bg-[#3f111a] -rotate-12 shadow-md z-10" />
                 <div className="absolute -bottom-4 -right-4 w-12 h-6 bg-[#3f111a] -rotate-12 shadow-md z-10" />
-                <img src="/avatar2.png" alt="Amine" className="w-full rounded-[1.5rem] bg-white object-cover" />
+                <img src="/profile.jpg" alt="Amine" className="w-full rounded-[1.5rem] object-cover" />
               </div>
             </div>
           </motion.div>
