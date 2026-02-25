@@ -7,16 +7,25 @@ const navItems = ["Home", "About", "Projects", "Contact"];
 
 const projects = [
   {
-    title: "Weather Checker Web Application",
-    desc: "Developed a fully interactive weather dashboard utilizing JavaScript, RESTful API Design and asynchronous data fetching, leading to a 100% reduction in page reloads.",
+    title: "E-Commerce Website",
+    desc: "A comprehensive online shopping platform featuring product catalogs, secure checkout, and user account management with a modern UI.",
+    image: "/project1.png",
+    tags: ["React", "Node.js", "Tailwind", "Stripe"],
+    link: "https://github.com/ibhumika/Project---3"
+  },
+  {
+    title: "Weather Checker",
+    desc: "Interactive weather dashboard utilizing REST APIs for real-time data fetching, featuring location-based queries and 35% faster retrieval.",
     image: "/project3.png",
-    tags: ["HTML", "CSS", "JavaScript", "REST APIs"]
+    tags: ["JavaScript", "REST APIs", "HTML", "CSS"],
+    link: "https://github.com/ibhumika"
   },
   {
     title: "Library Management System",
-    desc: "Engineered a library management system utilizing Java, AWT, and Swing for the UI and SQL for the database, streamlining book checkout processes.",
-    image: "/project1.png",
-    tags: ["Java", "AWT", "Swing", "MySQL"]
+    desc: "Java-based desktop application with MySQL integration for streamlined book tracking, reducing checkout errors by 15%.",
+    image: "/project2.png",
+    tags: ["Java", "Swing", "AWT", "MySQL"],
+    link: "https://github.com/ibhumika"
   }
 ];
 
@@ -269,7 +278,7 @@ export default function Home() {
 
                   <div className="flex items-center gap-3 pt-4">
                     <Button variant="outline" size="sm" asChild className="rounded-full border-primary/30 hover:bg-primary hover:text-white transition-all flex-1">
-                      <a href="https://github.com/ibhumika" target="_blank" rel="noopener noreferrer">GitHub</a>
+                      <a href={project.link} target="_blank" rel="noopener noreferrer">GitHub</a>
                     </Button>
                   </div>
                 </div>
