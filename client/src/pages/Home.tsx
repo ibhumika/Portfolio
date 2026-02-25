@@ -3,7 +3,7 @@ import { motion, AnimatePresence } from "framer-motion";
 import { Github, Linkedin, MessageCircle, MapPin, Mail, Phone, ExternalLink, Code2, Smartphone, Palette, TerminalSquare } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
-const navItems = ["Home", "About", "Projects", "Services", "Contact"];
+const navItems = ["Home", "About", "Projects", "Contact"];
 
 const projects = [
   {
@@ -125,16 +125,6 @@ export default function Home() {
         </ul>
       </nav>
 
-      {/* Floating Name */}
-      <div className="fixed right-8 top-1/2 -translate-y-1/2 z-40 hidden lg:flex flex-col items-center gap-4">
-        <div className="p-3 glass-nav rounded-2xl mb-2">
-          <TerminalSquare className="w-8 h-8 text-foreground" />
-        </div>
-        <p className="font-sans font-bold tracking-wider vertical-text text-xl" style={{ writingMode: 'vertical-rl', transform: 'rotate(180deg)'}}>
-          @BHUMIKA_CODES
-        </p>
-      </div>
-
       <main className="max-w-6xl mx-auto px-6 pt-32 pb-24 space-y-40">
         
         {/* Hero Section */}
@@ -161,25 +151,25 @@ export default function Home() {
               </p>
               
               <div className="flex items-center gap-4 text-sm text-foreground/80 pt-2">
-                <span className="flex items-center gap-1"><MapPin className="w-4 h-4" /> Gurugram, Haryana</span>
+                <span className="flex items-center gap-1"><MapPin className="w-4 h-4" /> Delhi NCR, India</span>
                 <span className="flex items-center gap-1"><div className="w-2 h-2 rounded-full bg-green-500" /> Open to Roles</span>
               </div>
 
               <div className="flex flex-wrap gap-4 pt-6">
-                <Button className="bg-primary hover:bg-primary/90 text-white rounded-full px-8 py-6 text-lg shadow-[0_0_20px_rgba(244,63,94,0.4)] transition-all hover:scale-105">
-                  Contact Me <ExternalLink className="w-4 h-4 ml-2" />
+                <Button asChild className="bg-primary hover:bg-primary/90 text-white rounded-full px-8 py-6 text-lg shadow-[0_0_20px_rgba(244,63,94,0.4)] transition-all hover:scale-105">
+                  <a href="mailto:bhumikashaklan@gmail.com">Contact Me <ExternalLink className="w-4 h-4 ml-2" /></a>
                 </Button>
-                <Button variant="outline" className="rounded-full px-8 py-6 text-lg border-primary/30 hover:bg-primary/10 transition-all">
-                  Download Resume
+                <Button variant="outline" asChild className="rounded-full px-8 py-6 text-lg border-primary/30 hover:bg-primary/10 transition-all">
+                  <a href="#">Download Resume</a>
                 </Button>
               </div>
 
               <div className="flex items-center gap-6 pt-12">
                 <span className="text-sm font-medium text-muted-foreground">Find me on:</span>
                 <div className="flex gap-4">
-                  <a href="#" className="text-foreground/70 hover:text-primary transition-colors"><Github className="w-5 h-5" /></a>
-                  <a href="#" className="text-foreground/70 hover:text-primary transition-colors"><Linkedin className="w-5 h-5" /></a>
-                  <a href="#" className="text-foreground/70 hover:text-primary transition-colors"><MessageCircle className="w-5 h-5" /></a>
+                  <a href="https://github.com/ibhumika" target="_blank" rel="noopener noreferrer" className="text-foreground/70 hover:text-primary transition-colors"><Github className="w-5 h-5" /></a>
+                  <a href="https://www.linkedin.com/in/bhumikashaklan" target="_blank" rel="noopener noreferrer" className="text-foreground/70 hover:text-primary transition-colors"><Linkedin className="w-5 h-5" /></a>
+                  <a href="mailto:bhumikashaklan@gmail.com" className="text-foreground/70 hover:text-primary transition-colors"><Mail className="w-5 h-5" /></a>
                 </div>
               </div>
             </motion.div>
@@ -210,10 +200,10 @@ export default function Home() {
             viewport={{ once: true, margin: "-100px" }}
             className="grid lg:grid-cols-12 gap-12 items-center"
           >
-            <div className="lg:col-span-7 space-y-6">
+            <div className="lg:col-span-12 space-y-6">
               <h2 className="text-sm font-sans font-bold tracking-[0.2em] text-primary uppercase">About Me</h2>
               <h3 className="text-4xl font-serif font-bold">Bridging Software & Intelligence</h3>
-              <div className="space-y-4 text-muted-foreground text-lg leading-relaxed">
+              <div className="space-y-4 text-muted-foreground text-lg leading-relaxed max-w-3xl">
                 <p>
                   I'm Bhumika, a Master of Computer Applications student at Gurugram University with a strong foundation in Web Development and AI.
                 </p>
@@ -222,7 +212,7 @@ export default function Home() {
                 </p>
                 <div className="pt-4">
                   <p className="font-semibold text-foreground mb-3">Core Technical Skills:</p>
-                  <ul className="grid grid-cols-2 gap-y-2">
+                  <ul className="grid grid-cols-2 md:grid-cols-3 gap-y-2">
                     <li className="flex items-center gap-2"><div className="w-1.5 h-1.5 rounded-full bg-primary" /> Python & Java</li>
                     <li className="flex items-center gap-2"><div className="w-1.5 h-1.5 rounded-full bg-primary" /> ReactJS & JavaScript</li>
                     <li className="flex items-center gap-2"><div className="w-1.5 h-1.5 rounded-full bg-primary" /> HTML & CSS</li>
@@ -233,112 +223,11 @@ export default function Home() {
                 </div>
               </div>
             </div>
-            
-            <div className="lg:col-span-5 relative">
-              <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[120%] h-[120%] bg-primary/10 blur-[80px] rounded-full pointer-events-none" />
-              <div className="relative glass-card p-4 rounded-[2rem] border border-primary/20 rotate-3 transition-transform hover:rotate-0 duration-500">
-                <div className="absolute -top-4 -left-4 w-12 h-6 bg-[#3f111a] -rotate-12 shadow-md z-10" />
-                <div className="absolute -bottom-4 -right-4 w-12 h-6 bg-[#3f111a] -rotate-12 shadow-md z-10" />
-                <img src="/profile.jpg" alt="Bhumika" className="w-full rounded-[1.5rem] object-cover" />
-              </div>
-            </div>
           </motion.div>
         </section>
 
         {/* Projects Section */}
         <section id="projects" className="py-20">
-          <motion.div
-            initial={{ opacity: 0, y: 30 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            className="text-center mb-16"
-          >
-            <h2 className="text-sm font-sans font-bold tracking-[0.2em] text-foreground/60 uppercase mb-4">Projects</h2>
-            <h3 className="text-4xl font-serif font-bold text-primary mb-6 text-glow">Featured Work</h3>
-            <p className="text-muted-foreground max-w-2xl mx-auto">
-              A showcase of my recent projects demonstrating expertise in full-stack development, modern frameworks, and creative problem-solving.
-            </p>
-          </motion.div>
-
-          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-            {projects.map((project, idx) => (
-              <motion.div
-                key={idx}
-                initial={{ opacity: 0, y: 30 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
-                transition={{ delay: idx * 0.1 }}
-                className="glass-card rounded-[1.5rem] overflow-hidden group"
-              >
-                <div className="h-48 overflow-hidden bg-white/5 relative p-4">
-                  <div className="absolute inset-0 bg-gradient-to-t from-[#150508] to-transparent z-10 opacity-60" />
-                  <img src={project.image} alt={project.title} className="w-full h-full object-cover rounded-xl group-hover:scale-105 transition-transform duration-500" />
-                </div>
-                <div className="p-6 space-y-4 relative z-20 bg-gradient-to-b from-transparent to-[#150508]">
-                  <h4 className="text-xl font-bold font-serif">{project.title}</h4>
-                  <p className="text-sm text-muted-foreground line-clamp-2">{project.desc}</p>
-                  
-                  <div className="flex flex-wrap gap-2 pt-2">
-                    {project.tags.map(tag => (
-                      <span key={tag} className="text-xs px-3 py-1 rounded-full border border-primary/30 bg-primary/10 text-primary">
-                        {tag}
-                      </span>
-                    ))}
-                  </div>
-
-                  <div className="flex items-center gap-3 pt-4">
-                    <Button variant="outline" size="sm" className="rounded-full border-primary/30 hover:bg-primary hover:text-white transition-all flex-1">
-                      GitHub
-                    </Button>
-                    <Button size="sm" className="rounded-full bg-primary hover:bg-primary/90 text-white flex-1">
-                      Live Demo
-                    </Button>
-                  </div>
-                </div>
-              </motion.div>
-            ))}
-          </div>
-        </section>
-
-        {/* Services Section */}
-        <section id="services" className="py-20">
-          <motion.div
-            initial={{ opacity: 0, y: 30 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            className="text-center mb-16"
-          >
-            <h3 className="text-4xl font-serif font-bold text-primary mb-6 text-glow uppercase tracking-wider">OUR Features & Services</h3>
-          </motion.div>
-
-          <div className="grid md:grid-cols-3 gap-8">
-            {services.map((service, idx) => (
-              <motion.div
-                key={idx}
-                initial={{ opacity: 0, scale: 0.95 }}
-                whileInView={{ opacity: 1, scale: 1 }}
-                viewport={{ once: true }}
-                transition={{ delay: idx * 0.1 }}
-                className="glass-card p-8 rounded-[2rem] flex flex-col items-center text-center group hover:bg-primary/5 transition-colors"
-              >
-                <div className="w-16 h-16 rounded-full bg-primary/10 border border-primary/30 flex items-center justify-center mb-6 group-hover:scale-110 group-hover:bg-primary group-hover:text-white transition-all duration-300">
-                  <service.icon className="w-8 h-8 text-primary group-hover:text-white transition-colors" />
-                </div>
-                <h4 className="text-xl font-serif font-bold mb-4">{service.title}</h4>
-                <p className="text-sm text-muted-foreground mb-8 leading-relaxed">
-                  {service.desc}
-                </p>
-                <div className="mt-auto space-y-2 w-full">
-                  {service.tags.map(tag => (
-                    <div key={tag} className="text-xs px-4 py-2 rounded-full border border-white/5 bg-white/5 text-foreground/70 w-full text-center">
-                      {tag}
-                    </div>
-                  ))}
-                </div>
-              </motion.div>
-            ))}
-          </div>
-        </section>
 
         {/* Contact Section */}
         <section id="contact" className="py-20">
@@ -363,28 +252,25 @@ export default function Home() {
                   </div>
                   <span className="text-foreground/80 group-hover:text-primary transition-colors font-mono">bhumikashaklan@gmail.com</span>
                 </a>
-                
-                <a href="tel:+919773830765" className="flex items-center gap-4 group cursor-pointer">
-                  <div className="w-12 h-12 rounded-full bg-primary/10 border border-primary/30 flex items-center justify-center group-hover:bg-primary transition-colors">
-                    <Phone className="w-5 h-5 text-primary group-hover:text-white" />
-                  </div>
-                  <span className="text-foreground/80 group-hover:text-primary transition-colors font-mono">+91 9773830765</span>
-                </a>
 
                 <div className="flex items-center gap-4 group">
                   <div className="w-12 h-12 rounded-full bg-primary/10 border border-primary/30 flex items-center justify-center">
                     <MapPin className="w-5 h-5 text-primary" />
                   </div>
-                  <span className="text-foreground/80 font-mono">Gurugram, Haryana</span>
+                  <span className="text-foreground/80 font-mono">Delhi NCR, India</span>
                 </div>
               </div>
 
               <div className="flex gap-4 pt-4">
-                {['Github', 'LinkedIn', 'WhatsApp'].map((platform, i) => (
-                  <button key={platform} className="w-10 h-10 rounded-full bg-white/5 border border-white/10 hover:border-primary hover:bg-primary/10 flex items-center justify-center transition-all hover:-translate-y-1">
-                    {i === 0 ? <Github className="w-4 h-4" /> : i === 1 ? <Linkedin className="w-4 h-4" /> : <MessageCircle className="w-4 h-4" />}
-                  </button>
-                ))}
+                <a href="https://github.com/ibhumika" target="_blank" rel="noopener noreferrer" className="w-10 h-10 rounded-full bg-white/5 border border-white/10 hover:border-primary hover:bg-primary/10 flex items-center justify-center transition-all hover:-translate-y-1">
+                  <Github className="w-4 h-4" />
+                </a>
+                <a href="https://www.linkedin.com/in/bhumikashaklan" target="_blank" rel="noopener noreferrer" className="w-10 h-10 rounded-full bg-white/5 border border-white/10 hover:border-primary hover:bg-primary/10 flex items-center justify-center transition-all hover:-translate-y-1">
+                  <Linkedin className="w-4 h-4" />
+                </a>
+                <a href="mailto:bhumikashaklan@gmail.com" className="w-10 h-10 rounded-full bg-white/5 border border-white/10 hover:border-primary hover:bg-primary/10 flex items-center justify-center transition-all hover:-translate-y-1">
+                  <Mail className="w-4 h-4" />
+                </a>
               </div>
             </div>
 
