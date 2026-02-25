@@ -228,6 +228,55 @@ export default function Home() {
 
         {/* Projects Section */}
         <section id="projects" className="py-20">
+          <motion.div
+            initial={{ opacity: 0, y: 30 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            className="text-center mb-16"
+          >
+            <h2 className="text-sm font-sans font-bold tracking-[0.2em] text-foreground/60 uppercase mb-4">Projects</h2>
+            <h3 className="text-4xl font-serif font-bold text-primary mb-6 text-glow">Featured Work</h3>
+            <p className="text-muted-foreground max-w-2xl mx-auto">
+              A showcase of my recent projects demonstrating expertise in modern frameworks and creative problem-solving.
+            </p>
+          </motion.div>
+
+          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+            {projects.map((project, idx) => (
+              <motion.div
+                key={idx}
+                initial={{ opacity: 0, y: 30 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true }}
+                transition={{ delay: idx * 0.1 }}
+                className="glass-card rounded-[1.5rem] overflow-hidden group"
+              >
+                <div className="h-48 overflow-hidden bg-white/5 relative p-4">
+                  <div className="absolute inset-0 bg-gradient-to-t from-[#150508] to-transparent z-10 opacity-60" />
+                  <img src={project.image} alt={project.title} className="w-full h-full object-cover rounded-xl group-hover:scale-105 transition-transform duration-500" />
+                </div>
+                <div className="p-6 space-y-4 relative z-20 bg-gradient-to-b from-transparent to-[#150508]">
+                  <h4 className="text-xl font-bold font-serif">{project.title}</h4>
+                  <p className="text-sm text-muted-foreground line-clamp-2">{project.desc}</p>
+                  
+                  <div className="flex flex-wrap gap-2 pt-2">
+                    {project.tags.map(tag => (
+                      <span key={tag} className="text-xs px-3 py-1 rounded-full border border-primary/30 bg-primary/10 text-primary">
+                        {tag}
+                      </span>
+                    ))}
+                  </div>
+
+                  <div className="flex items-center gap-3 pt-4">
+                    <Button variant="outline" size="sm" asChild className="rounded-full border-primary/30 hover:bg-primary hover:text-white transition-all flex-1">
+                      <a href="https://github.com/ibhumika" target="_blank" rel="noopener noreferrer">GitHub</a>
+                    </Button>
+                  </div>
+                </div>
+              </motion.div>
+            ))}
+          </div>
+        </section>
 
         {/* Contact Section */}
         <section id="contact" className="py-20">
