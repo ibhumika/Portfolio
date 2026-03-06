@@ -334,29 +334,46 @@ export default function Home() {
 
             <div className="glass-card p-8 rounded-[2rem] relative overflow-hidden">
               <div className="absolute top-0 right-0 w-64 h-64 bg-primary/10 blur-[80px] pointer-events-none rounded-full" />
-              <form className="space-y-6 relative z-10" onSubmit={(e) => e.preventDefault()}>
+              <form 
+                className="space-y-6 relative z-10" 
+                onSubmit={(e) => {
+                  e.preventDefault();
+                  const formData = new FormData(e.currentTarget);
+                  const name = formData.get('name');
+                  const email = formData.get('email');
+                  const message = formData.get('message');
+                  const body = `Name: ${name}%0D%0AFrom: ${email}%0D%0A%0D%0AMessage:%0D%0A${message}`;
+                  window.location.href = `mailto:bhumikashaklan@gmail.com?subject=New Portfolio Message from ${name}&body=${body}`;
+                }}
+              >
                 <div>
                   <input 
+                    name="name"
                     type="text" 
                     placeholder="Your Name" 
+                    required
                     className="w-full bg-[#080103] border border-primary/20 rounded-xl px-6 py-4 text-foreground focus:outline-none focus:border-primary/50 transition-colors"
                   />
                 </div>
                 <div>
                   <input 
+                    name="email"
                     type="email" 
                     placeholder="Your Email" 
+                    required
                     className="w-full bg-[#080103] border border-primary/20 rounded-xl px-6 py-4 text-foreground focus:outline-none focus:border-primary/50 transition-colors"
                   />
                 </div>
                 <div>
                   <textarea 
+                    name="message"
                     placeholder="Your Message" 
                     rows={4}
+                    required
                     className="w-full bg-[#080103] border border-primary/20 rounded-xl px-6 py-4 text-foreground focus:outline-none focus:border-primary/50 transition-colors resize-none"
                   ></textarea>
                 </div>
-                <Button className="rounded-full bg-primary/20 border border-primary/40 text-primary hover:bg-primary hover:text-white px-8 transition-all duration-300">
+                <Button type="submit" className="rounded-full bg-primary/20 border border-primary/40 text-primary hover:bg-primary hover:text-white px-8 transition-all duration-300">
                   Send Message
                 </Button>
               </form>
