@@ -169,7 +169,7 @@ export default function Home() {
                   <a href="mailto:bhumikashaklan@gmail.com">Contact Me <ExternalLink className="w-4 h-4 ml-2" /></a>
                 </Button>
                 <Button variant="outline" asChild className="rounded-full px-8 py-6 text-lg border-primary/30 hover:bg-primary/10 transition-all">
-                  <a href="#">Download Resume</a>
+                  <a href="/Bhumika_Resume.pdf" download="Bhumika_Resume.pdf">Download Resume</a>
                 </Button>
               </div>
 
@@ -278,7 +278,7 @@ export default function Home() {
 
                   <div className="flex items-center gap-3 pt-4">
                     <Button variant="outline" size="sm" asChild className="rounded-full border-primary/30 hover:bg-primary hover:text-white transition-all flex-1">
-                      <a href={project.link} target="_blank" rel="noopener noreferrer">GitHub</a>
+                      <a href="https://github.com/ibhumika" target="_blank" rel="noopener noreferrer">GitHub</a>
                     </Button>
                   </div>
                 </div>
